@@ -1,0 +1,4 @@
+articles/*.md -text
+docs/** text eol=lf
+README.md text eol=lf
+repo-config.json text eol=lf

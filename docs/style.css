@@ -1,0 +1,58 @@
+*{box-sizing:border-box}
+:root{--ink:#162d44;--blue:#174fbd;--quiet:#52657a;--rule:#d3deeb;--wash:#f1f6fc}
+html{scroll-padding-top:18px}
+body{margin:0;font:17px/1.86 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#fff;overflow-wrap:anywhere}
+a{color:var(--blue);text-underline-offset:4px;text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1160px;padding-inline:32px;margin-inline:auto}
+header{border-bottom:1px solid var(--rule)}
+header nav,footer{display:flex;align-items:center;gap:24px;font-size:15px}
+header nav{padding-block:18px}
+.logo{margin-right:auto;font-size:18px;letter-spacing:.015em;color:var(--ink);font-weight:750}
+.logo b{background:var(--blue);border-radius:7px;display:inline-block;margin-right:8px;color:white;text-align:center;width:36px;line-height:36px;font-family:monospace}
+.hero{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--wash);border-radius:18px;margin:42px 0 26px;padding:48px}
+.hero p{max-width:33em;margin:0;color:var(--quiet)}
+.tag{font-weight:650;font-size:14px;color:var(--blue);letter-spacing:.065em}
+h1,h2,h3{line-height:1.45;letter-spacing:-.022em;text-wrap:balance}
+.hero h1{font-size:clamp(40px,5.4vw,68px);margin:12px 0 20px;line-height:1.15}
+.year{background:repeating-linear-gradient(0deg,#c6daef,#c6daef 5px,transparent 5px,transparent 8px);background-clip:text;color:transparent;font:bold clamp(86px,13vw,158px)/1 system-ui;letter-spacing:-.07em}
+.card{display:grid;grid-template-columns:80px 1fr 42px;gap:18px;align-items:start;border-bottom:1px solid var(--rule);padding:30px 22px;color:inherit}
+.card:hover{background:var(--wash);text-decoration:none}
+.card h2{font-size:25px;margin:5px 0}
+.card:hover h2{color:var(--blue)}
+.card p{margin:0 0 12px}
+.byline,.date,footer,.notice{color:var(--quiet);font-size:15px}
+.number{font:600 40px/1.15 ui-monospace,monospace;color:#5679a0}
+.arrow{font-size:25px;color:var(--blue);text-align:center}
+.notice{padding:16px 20px;background:var(--wash);border-left:3px solid #89acd6;margin-top:34px}
+footer{margin-top:64px!important;padding-block:24px;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--rule)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr)  minmax(0,3.35fr);gap:6%;align-items:start;margin-top:50px}
+aside{position:sticky;top:24px;font-size:15px;line-height:1.65}
+aside nav{display:grid;gap:15px;margin:22px 0;padding-block:22px;border-block:1px solid var(--rule)}
+aside nav a{color:var(--quiet)}
+article{min-width:0;font-size:18px;line-height:1.95}
+article h1{font-size:clamp(30px,3.2vw,40px);margin:9px 0 12px}
+article h2{font-size:25px;margin:42px 0 15px}
+article h3{font-size:21px;margin:30px 0 10px}
+article p{margin:0 0 19px}
+.date{padding-bottom:20px;border-bottom:1px solid var(--rule);margin-bottom:26px}
+.table{overflow-x:auto;margin:24px 0;border-radius:10px;border:1px solid var(--rule)}
+table{width:100%;min-width:660px;border-collapse:collapse;line-height:1.7;font-size:15.5px;text-align:left}
+th,td{padding:13px 16px;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{background:var(--ink);color:white}
+td:first-child{font-weight:650;color:#143f7c;white-space:nowrap}
+tbody tr:nth-child(even){background:#f5f8fc}
+tr:last-child td{border-bottom:none}
+article section a{display:flex;gap:15px;justify-content:space-between;padding:13px 0;border-top:1px solid var(--rule);font-size:16px}
+@media(max-width:860px){
+.wrap{padding-inline:22px}.layout{display:block;margin-top:26px}aside{position:static;display:flex;gap:12px;justify-content:space-between;margin-bottom:24px}aside nav,.year{display:none}
+.hero{margin:25px 0 12px;padding:26px}.card{grid-template-columns:46px minmax(0,1fr);gap:10px;padding:24px 5px}
+.number{font-size:29px}.arrow{display:none}.card h2,article h2{font-size:22px}
+article{font-size:17px}.table:after{content:"横向滑动查看完整表格 →";position:sticky;left:0;display:block;font-size:13px;padding:6px 12px;background:var(--wash);color:var(--quiet)}
+}
+@media(max-width:520px){
+.wrap{padding-inline:16px}header nav,footer{gap:12px;font-size:13px;flex-wrap:wrap}.logo{font-size:16px}.logo b{display:none}
+.hero{padding:22px}.hero p,.card p{font-size:16px}.tag{font-size:13px}footer span{order:3;width:100%}
+article h1{font-size:28px}
+}
